@@ -1,0 +1,100 @@
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    max-width: 400px;
+    width: 100%;
+}
+
+h2 {
+    text-align: center;
+    color: #f2909c;
+    margin-bottom: 20px;
+}
+
+/* Submenú mejorado */
+.submenu {
+    display: flex;
+    justify-content: space-between; /* Calculadora 1 a la izquierda, 2 a la derecha */
+    margin-bottom: 30px;
+}
+
+.submenu button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f2909c, #f2909c);
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    flex: 1; /* Ambos botones toman tamaño igual */
+    margin: 0 5px; /* Separación entre botones */
+}
+
+.submenu button:hover {
+    background: linear-gradient(135deg, #f2909c, #f9bdcb);
+    transform: translateY(-2px);
+}
+
+/* Calculadoras */
+.calc {
+    display: block;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    color: #333;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Botones de cálculo con misma animación que submenú */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f2909c, #ff85a2);
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #f2909c, #f2909c);
+    transform: translateY(-2px);
+}
+
+/* Resultados */
+#resultado1, #resultado2 {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333;
+    text-align: center;
+}
